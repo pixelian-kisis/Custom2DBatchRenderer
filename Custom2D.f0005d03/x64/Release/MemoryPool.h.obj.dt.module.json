@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Custom2D.f0005d03\\x64\\Release\\MemoryPool.obj",
+            "outputs": [
+                "Custom2D.f0005d03\\x64\\Release\\MemoryPool.h.obj.dt.module.json",
+                "Custom2D.f0005d03\\x64\\Release\\MemoryPool.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

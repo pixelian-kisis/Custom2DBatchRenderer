@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Custom2D.f0005d03\\x64\\Debug\\main.obj",
+            "outputs": [
+                "Custom2D.f0005d03\\x64\\Debug\\main.cpp.obj.dt.module.json",
+                "Custom2D.f0005d03\\x64\\Debug\\main.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
